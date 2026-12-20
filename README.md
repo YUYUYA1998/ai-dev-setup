@@ -83,3 +83,9 @@ ai-dev-setup/
 ```
 
 底层原理与手工回滚命令详单请参阅：[references/windows-deep-tuning-guide.md](references/windows-deep-tuning-guide.md)。
+
+---
+
+## 配套姐妹项目
+
+- **[`ai-dev-backup`](https://github.com/YUYUYA1998/ai-dev-backup)** — 面向一人公司 / 独立开发者 / AI 玩家的**极省空间、可秒级回滚**轻量备份套件 + 标准 AI Agent Skill（Restic 加密块级去重、GFS 7日/4周/12月封顶留存、含密钥扫描门禁的 Git 私库安全同步、满 30 天冷备已核自动瘦身）。配完开发环境后直接装上它，一键守住代码与重要数据底线。
